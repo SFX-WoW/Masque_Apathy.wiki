@@ -2,6 +2,13 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [10.1.0](#1010)
+- [10.0.7](#1007)
+- [10.0.5](#1005)
+- [10.0.2](#1002)
+- [10.0.1](#1001)
+- [10.0.0](#1000)
+- [9.2.7](#927)
 - [9.2.6](#926)
 - [9.2.5](#925)
 - [9.2.1](#921)
@@ -51,76 +58,94 @@
 
 </p></details>
 
+## [10.1.0][Top]
+
+- Added an `IconTexture` for the **AddOns** menu. (#38)
+- Updated the `API_VERSION` to `100100`.
+- Updated the folder structure.
+- Updated the `Interface` version for **Retail** to `100100`. (#37)
+- Updated the `X-Discord` ToC entry.
+
+## [10.0.7][Top]
+
+- Updated the `Interface` version for **Retail** to `100007`. (#36)
+
+## [10.0.5][Top]
+
+- Updated the `Interface` version for **Retail** to `100005`. (#34)
+- Updated the `Interface` version for **Wrath Classic** to `30401`. (#33)
+- Updated the skin for **Masque** 10.0.5. (#35)
+
 ## [10.0.2][Top]
 
 - Minor code clean-up.
-- Updated the `API_VERSION` to `100002`. (#28)
-- Updated the `Interface` version for _Retail_ to `100002`. (#29)
+- Updated the `API_VERSION` to `100002`. (#32)
+- Updated the `Interface` version for **Retail** to `100002`. (#31)
 
 ## [10.0.1][Top]
 
-- Fixed an issue that allowed the `HotKey`, `Duration` and `Name` text to extend beyond the button.
+- Fixed an issue that allowed the `HotKey`, `Duration` and `Name` text to extend beyond the button. (#30)
 
 ## [10.0.0][Top]
 
-- Removed the _TBC Classic_ ToC file.
-- Updated the `Interface` version for _Retail_ to `100000`.
-- Updated the skins for Masque 10.0.0.
+- Removed the **TBC Classic** ToC file.
+- Updated the `Interface` version for **Retail** to `100000`.
+- Updated the skins for **Masque** `10.0.0`.
 
 ## [9.2.7][Top]
 
-- Updated the `Interface` version for _Retail_ to `90207`.
+- Updated the `Interface` version for **Retail** to `90207`.
 
 ## [9.2.6][Top]
 
-- Added _Wrath of the Lich King Classic_ support.
+- Added **Wrath of the Lich King Classic** support.
 
 ## [9.2.5][Top]
 
-- Updated the `Interface` version for _Retail_ to `90205`.
+- Updated the `Interface` version for **Retail** to `90205`.
 
 ## [9.2.1][Top]
 
-- Updated the `Interface` version for _Classic_ to `11403`.
-- Updated the `Interface` version for _TBC Classic_ to `20504`.
+- Updated the `Interface` version for **Classic** to `11403`.
+- Updated the `Interface` version for **TBC Classic** to `20504`.
 
 ## [9.2.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90200`.
-- Updated the `Interface` version for _Classic_ to `11402`.
-- Updated the `Interface` version for _TBC Classic_ to `20503`.
+- Updated the `Interface` version for **Retail** to `90200`.
+- Updated the `Interface` version for **Classic** to `11402`.
+- Updated the `Interface` version for **TBC Classic** to `20503`.
 
 ## [9.1.5][Top]
 
 - Switched to a unified package.
-- Updated the `Interface` version for _Classic_ to `11401`.
-- Updated the `Interface` version for _Retail_ to `90105`.
+- Updated the `Interface` version for **Classic** to `11401`.
+- Updated the `Interface` version for **Retail** to `90105`.
 
 ## [9.1.1][Top]
 
-- Updated the `Interface` version for _Classic_ to `11400`.
-- Updated the `Interface` version for _TBC Classic_ to `20502`.
+- Updated the `Interface` version for **Classic** to `11400`.
+- Updated the `Interface` version for **TBC Classic** to `20502`.
 
 ## [9.1.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90100`.
+- Updated the `Interface` version for **Retail** to `90100`.
 
 ## [9.0.6][Top]
 
-- Added _Burning Crusade Classic_ support.
+- Added **Burning Crusade Classic** support.
 - Added Wago.io support.
-- Updated the `Interface` version for _Classic_ to `11307`.
+- Updated the `Interface` version for **Classic** to `11307`.
 
 ## [9.0.5][Top]
 
-- Updated the `Interface` version for _Classic_ to `11306`.
-- Updated the `Interface` version for _Retail_ to `90005`.
+- Updated the `Interface` version for **Classic** to `11306`.
+- Updated the `Interface` version for **Retail** to `90005`.
 
 ## [9.0.3][Top]
 
 - Changed `Masque_Version` to `API_VERSION`.
 - Updated `API_VERSION` to `90002`.
-- Updated the `Interface` version for _Retail_ to `90002`.
+- Updated the `Interface` version for **Retail** to `90002`.
 
 ## [9.0.2][Top]
 
@@ -132,13 +157,13 @@
 - Added support for the `IconOverlay2` (Conduit Frame) item button region.
 - All textures have been recreated from the source at a higher resolution.
 - Lowered the level of the `JunkIcon` region.
-- Switched to Masque's default `Backdrop` textures for _Action_, _Item_ and _Pet_ buttons.
+- Switched to Masque's default `Backdrop` textures for **Action**, **Item** and **Pet** buttons.
 - Updated the level of the `HotKey`, `Count` and `Duration` regions so that they appear above other regions.
 - Updated the `Masque_Version` to `90001`.
 
 ## [9.0.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90001`.
+- Updated the `Interface` version for **Retail** to `90001`.
 
 ## [8.3.2][Top]
 
@@ -151,8 +176,8 @@
 
 ## [8.3.0][Top]
 
-- Updated the _Classic_ ToC to `11305`.
-- Updated the _Retail_ ToC to `80300`.
+- Updated the **Classic** ToC to `11305`.
+- Updated the **Retail** ToC to `80300`.
 
 ## [8.2.6][Top]
 
@@ -161,12 +186,12 @@
 
 ## [8.2.5][Top]
 
-- Updated the skin info for _Masque_'s UI changes.
-- Added _Classic_ support.
+- Updated the skin info for **Masque**'s UI changes.
+- Added **Classic** support.
 - Added a `Shadow` texture.
 - Added a `NewAction` texture.
 - Added an `AutoCastable` texture.
-- Added support for new regions added in _Masque_.
+- Added support for new regions added in **Masque**.
 - The following regions now use a color instead of a texture:
   - `Backdrop`
   - `Flash`
